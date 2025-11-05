@@ -17,6 +17,7 @@ Route::get('/', function () {
 Route::get('/teste', function () {
     $nome = "Leandro";
     $ano_nascimento='1976';
+    $teste = 'senac';
     $idade = 2023-$ano_nascimento;
 
 
